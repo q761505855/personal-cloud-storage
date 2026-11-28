@@ -164,8 +164,8 @@
         "showPoc": true,
         "showValueArea": true,
         "showLabels": true,
-        "pocColor": "#e692f700",
-        "levelColor": "#aabcda00",
+        "pocColor": "#e692f719",
+        "levelColor": "#aabcda19",
         "valueAreaColor": "#df9834a6",
         "showDelta": true
       },
