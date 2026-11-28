@@ -214,7 +214,7 @@
         "columnWidth": 200
       },
       "cvd": {
-        "reset": "daily",
+        "reset": "continuous",
         "plot": "histogram",
         "showZero": true,
         "lineWidth": 2,
