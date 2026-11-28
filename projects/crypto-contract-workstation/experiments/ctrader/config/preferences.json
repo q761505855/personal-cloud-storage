@@ -23,7 +23,7 @@
     "panels": {
       "account": true,
       "order": true,
-      "dock": false,
+      "dock": true,
       "replay": true,
       "status": true
     },
