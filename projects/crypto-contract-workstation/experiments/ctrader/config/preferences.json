@@ -22,7 +22,7 @@
     "schemaVersion": 1,
     "panels": {
       "account": true,
-      "order": false,
+      "order": true,
       "dock": false,
       "replay": true,
       "status": true
