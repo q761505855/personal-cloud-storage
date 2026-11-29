@@ -140,6 +140,17 @@
             "styles": {}
           }
         ]
+      },
+      {
+        "height": 100,
+        "indicators": [
+          {
+            "name": "CVD",
+            "calcParams": [],
+            "visible": true,
+            "styles": {}
+          }
+        ]
       }
     ],
     "orderFlow": {
