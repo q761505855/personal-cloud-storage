@@ -125,19 +125,7 @@
         "styles": null
       }
     ],
-    "sub": [
-      {
-        "height": 168,
-        "indicators": [
-          {
-            "name": "CVD",
-            "calcParams": [],
-            "visible": true,
-            "styles": {}
-          }
-        ]
-      }
-    ],
+    "sub": [],
     "orderFlow": {
       "footprint": {
         "type": "bidAsk",
