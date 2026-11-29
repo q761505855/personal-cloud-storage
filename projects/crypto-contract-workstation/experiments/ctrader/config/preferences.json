@@ -115,7 +115,7 @@
               "color": "#ff827e"
             }
           ],
-          "bubbleMode": "volume"
+          "bubbleMode": "aggregate"
         }
       },
       {
