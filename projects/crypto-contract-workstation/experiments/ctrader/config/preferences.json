@@ -61,7 +61,7 @@
       {
         "name": "CANDLE_VOLUME_PROFILE",
         "calcParams": [],
-        "visible": true,
+        "visible": false,
         "styles": null
       },
       {
@@ -99,7 +99,7 @@
         "calcParams": [
           1000000
         ],
-        "visible": false,
+        "visible": true,
         "styles": {
           "bubbleColors": [
             {
