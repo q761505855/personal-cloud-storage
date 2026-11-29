@@ -227,7 +227,7 @@
         "maxNotional": 0,
         "minQuantity": 1,
         "maxQuantity": 0,
-        "minContracts": 50,
+        "minContracts": 40,
         "maxContracts": 0,
         "minLots": 1,
         "maxLots": 0,
