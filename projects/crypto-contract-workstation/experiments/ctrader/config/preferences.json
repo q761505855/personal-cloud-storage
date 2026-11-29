@@ -223,7 +223,7 @@
         "zeroColor": "#8493a8"
       },
       "bubbles": {
-        "thresholdUnit": "contracts",
+        "thresholdUnit": "quantity",
         "maxNotional": 0,
         "minQuantity": 10,
         "maxQuantity": 0,
