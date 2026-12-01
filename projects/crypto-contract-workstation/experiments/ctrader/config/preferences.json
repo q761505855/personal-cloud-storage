@@ -187,7 +187,7 @@
         "pocColor": "#ee77d4",
         "levelColor": "#aabcda",
         "showDelta": true,
-        "rowSizePercent": 0.1
+        "rowSizePercent": 1
       },
       "candleProfile": {
         "type": "volumeDelta",
