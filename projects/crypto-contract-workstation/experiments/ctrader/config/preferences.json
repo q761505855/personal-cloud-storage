@@ -15,7 +15,7 @@
     "1d"
   ],
   "replayStepPeriod": "1h",
-  "showTradeOverlays": false,
+  "showTradeOverlays": true,
   "chartWindowSize": {
     "width": 1100,
     "height": 760
