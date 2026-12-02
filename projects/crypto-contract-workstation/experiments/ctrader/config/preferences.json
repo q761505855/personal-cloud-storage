@@ -29,7 +29,7 @@
       "replay": true,
       "status": true
     },
-    "chartHeight": null,
+    "chartHeight": 280,
     "mobileChartHeight": null,
     "dockHeight": 220
   },
