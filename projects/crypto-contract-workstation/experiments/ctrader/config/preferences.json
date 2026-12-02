@@ -5,7 +5,7 @@
   "candleUpColor": "#0aabf0",
   "candleDownColor": "#faa329",
   "candleTransparency": 0,
-  "showCandleHoverDetails": true,
+  "showCandleHoverDetails": false,
   "pinnedPeriods": [
     "1m",
     "5m",
