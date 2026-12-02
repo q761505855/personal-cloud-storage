@@ -225,7 +225,7 @@
         "opacityByVolume": false,
         "fixedRadius": 8,
         "minRadius": 10,
-        "maxRadius": 60,
+        "maxRadius": 80,
         "hollow": false,
         "showText": true,
         "textColor": "#f2f5fa",
