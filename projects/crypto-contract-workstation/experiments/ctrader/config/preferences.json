@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "binanceRestBaseUrl": "https://fapi.binance.com",
   "candleType": "candle_solid",
-  "candleUpColor": "#2dc08e",
+  "candleUpColor": "#0aabf0",
   "candleDownColor": "#f92855",
-  "candleTransparency": 80,
+  "candleTransparency": 100,
   "showCandleHoverDetails": true,
   "pinnedPeriods": [
     "1m",
