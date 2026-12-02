@@ -25,11 +25,11 @@
     "panels": {
       "account": true,
       "order": true,
-      "dock": true,
+      "dock": false,
       "replay": true,
       "status": true
     },
-    "chartHeight": 280,
+    "chartHeight": 304,
     "mobileChartHeight": null,
     "dockHeight": 220
   },
@@ -127,19 +127,7 @@
         "styles": null
       }
     ],
-    "sub": [
-      {
-        "height": 152,
-        "indicators": [
-          {
-            "name": "CVD",
-            "calcParams": [],
-            "visible": true,
-            "styles": {}
-          }
-        ]
-      }
-    ],
+    "sub": [],
     "orderFlow": {
       "footprint": {
         "type": "bidAsk",
