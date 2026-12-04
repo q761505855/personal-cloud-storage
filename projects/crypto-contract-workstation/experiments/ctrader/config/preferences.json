@@ -16,6 +16,9 @@
   ],
   "replayStepPeriod": "1h",
   "showTradeOverlays": true,
+  "riskReward": {
+    "mode": "ratio"
+  },
   "chartWindowSize": {
     "width": 1100,
     "height": 760
