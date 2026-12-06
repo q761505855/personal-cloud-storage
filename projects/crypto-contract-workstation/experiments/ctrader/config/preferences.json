@@ -17,7 +17,8 @@
   "replayStepPeriod": "1h",
   "showTradeOverlays": true,
   "riskReward": {
-    "mode": "ratio"
+    "mode": "fixed-loss",
+    "lossAmount": 125
   },
   "chartWindowSize": {
     "width": 1100,
