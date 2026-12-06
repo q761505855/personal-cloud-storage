@@ -18,7 +18,7 @@
   "showTradeOverlays": true,
   "riskReward": {
     "mode": "fixed-loss",
-    "lossAmount": 1250
+    "lossAmount": 2500
   },
   "chartWindowSize": {
     "width": 1100,
