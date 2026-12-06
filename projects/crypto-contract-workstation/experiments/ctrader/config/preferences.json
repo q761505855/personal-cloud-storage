@@ -7,11 +7,10 @@
   "candleTransparency": 26,
   "showCandleHoverDetails": false,
   "pinnedPeriods": [
+    "15s",
     "1m",
     "5m",
     "15m",
-    "1h",
-    "4h",
     "1d"
   ],
   "replayStepPeriod": "1h",
