@@ -94,7 +94,7 @@
           ],
           "sessionVisibility": [
             false,
-            true,
+            false,
             true
           ],
           "showMidday": true
