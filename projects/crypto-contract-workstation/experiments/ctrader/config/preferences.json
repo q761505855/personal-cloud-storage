@@ -14,7 +14,7 @@
     "1d"
   ],
   "replayStepPeriod": "1m",
-  "showTradeOverlays": false,
+  "showTradeOverlays": true,
   "riskReward": {
     "mode": "fixed-loss-percent",
     "percentage": {
