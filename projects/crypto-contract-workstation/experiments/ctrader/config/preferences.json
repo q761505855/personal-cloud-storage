@@ -64,7 +64,7 @@
     "panels": {
       "account": true,
       "order": true,
-      "dock": true,
+      "dock": false,
       "replay": true,
       "status": true
     },
