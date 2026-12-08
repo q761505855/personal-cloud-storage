@@ -13,7 +13,7 @@
     "15m",
     "1d"
   ],
-  "replayStepPeriod": "1m",
+  "replayStepPeriod": "1h",
   "replayTradingDefaults": {
     "sources": {
       "ctrader": {
