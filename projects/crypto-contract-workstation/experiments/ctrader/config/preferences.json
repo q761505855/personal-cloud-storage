@@ -14,6 +14,31 @@
     "1d"
   ],
   "replayStepPeriod": "1m",
+  "replayTradingDefaults": {
+    "sources": {
+      "ctrader": {
+        "initialBalance": "10000",
+        "slippageRate": "0",
+        "leverageOverrides": []
+      },
+      "okx": {
+        "initialBalance": "10000",
+        "slippageRate": "0",
+        "leverageOverrides": []
+      },
+      "okx-local": {
+        "initialBalance": "10000",
+        "slippageRate": "0",
+        "leverageOverrides": []
+      },
+      "databento-cme": {
+        "initialBalance": "500000",
+        "slippageRate": "0",
+        "leverageOverrides": []
+      }
+    },
+    "cmeFeeOverrides": []
+  },
   "showTradeOverlays": false,
   "tradeMarkerStyle": {
     "entryColor": "#a6b5c9",
