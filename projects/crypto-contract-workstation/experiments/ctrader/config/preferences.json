@@ -39,7 +39,7 @@
     },
     "cmeFeeOverrides": []
   },
-  "showTradeOverlays": true,
+  "showTradeOverlays": false,
   "tradeMarkerStyle": {
     "entryColor": "#a6b5c9",
     "profitColor": "#4fd49f",
@@ -140,7 +140,7 @@
         "calcParams": [
           1000000
         ],
-        "visible": true,
+        "visible": false,
         "styles": {
           "bubbleColors": [
             {
