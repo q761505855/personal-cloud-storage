@@ -261,7 +261,7 @@
       "effort": {
         "mode": "confirmed",
         "percentile": 82,
-        "bounds": "poc",
+        "bounds": "candle",
         "extendBars": 20
       },
       "bubbles": {
