@@ -114,12 +114,6 @@
         "styles": null
       },
       {
-        "name": "MARKET_REGIME",
-        "calcParams": [],
-        "visible": true,
-        "styles": null
-      },
-      {
         "name": "MARKET_SESSIONS",
         "calcParams": [],
         "visible": true,
