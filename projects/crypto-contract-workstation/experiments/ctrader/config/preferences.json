@@ -110,13 +110,13 @@
       {
         "name": "CANDLE_VOLUME_PROFILE",
         "calcParams": [],
-        "visible": false,
+        "visible": true,
         "styles": null
       },
       {
         "name": "FOOTPRINT",
         "calcParams": [],
-        "visible": true,
+        "visible": false,
         "styles": {}
       },
       {
