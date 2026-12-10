@@ -184,7 +184,7 @@
     "orderFlow": {
       "footprint": {
         "type": "bidAsk",
-        "layout": "box",
+        "layout": "histogram",
         "input": "volume",
         "grouping": "auto",
         "targetRows": 22,
