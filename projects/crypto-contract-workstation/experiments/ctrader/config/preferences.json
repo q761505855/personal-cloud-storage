@@ -11,7 +11,9 @@
     "1m",
     "5m",
     "15m",
-    "1d"
+    "1d",
+    "40r",
+    "80r"
   ],
   "replayStepPeriod": "1h",
   "replayTradingDefaults": {
