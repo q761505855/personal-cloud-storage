@@ -258,6 +258,12 @@
         "negativeColor": "#ef7881",
         "zeroColor": "#8493a8"
       },
+      "effort": {
+        "mode": "pressure",
+        "percentile": 82,
+        "bounds": "candle",
+        "extendBars": 20
+      },
       "bubbles": {
         "thresholdUnit": "contracts",
         "maxNotional": 0,
