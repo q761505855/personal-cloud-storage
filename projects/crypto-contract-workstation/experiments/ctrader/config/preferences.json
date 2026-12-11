@@ -182,7 +182,7 @@
       {
         "name": "VWAP",
         "calcParams": [],
-        "visible": true,
+        "visible": false,
         "styles": null
       }
     ],
