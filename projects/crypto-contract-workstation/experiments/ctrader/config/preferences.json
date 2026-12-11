@@ -178,6 +178,12 @@
         "calcParams": [],
         "visible": true,
         "styles": null
+      },
+      {
+        "name": "VWAP",
+        "calcParams": [],
+        "visible": true,
+        "styles": null
       }
     ],
     "sub": [],
