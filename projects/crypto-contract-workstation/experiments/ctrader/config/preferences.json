@@ -248,7 +248,7 @@
         "showDelta": true
       },
       "candleProfile": {
-        "type": "volumeDelta",
+        "type": "volume",
         "showDelta": true,
         "rows": 200,
         "valueArea": 70,
