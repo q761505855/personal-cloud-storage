@@ -104,13 +104,13 @@
       {
         "name": "RANGE_EFFORT",
         "calcParams": [],
-        "visible": true,
+        "visible": false,
         "styles": null
       },
       {
         "name": "CANDLE_VOLUME_PROFILE",
         "calcParams": [],
-        "visible": false,
+        "visible": true,
         "styles": null
       },
       {
