@@ -178,31 +178,9 @@
         "calcParams": [],
         "visible": true,
         "styles": null
-      },
-      {
-        "name": "VWAP",
-        "calcParams": [],
-        "visible": false,
-        "styles": null
       }
     ],
-    "sub": [
-      {
-        "height": 100,
-        "indicators": [
-          {
-            "name": "VOL",
-            "calcParams": [
-              5,
-              10,
-              20
-            ],
-            "visible": true,
-            "styles": {}
-          }
-        ]
-      }
-    ],
+    "sub": [],
     "orderFlow": {
       "footprint": {
         "type": "bidAsk",
