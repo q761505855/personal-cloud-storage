@@ -180,7 +180,19 @@
         "styles": null
       }
     ],
-    "sub": [],
+    "sub": [
+      {
+        "height": 100,
+        "indicators": [
+          {
+            "name": "CVD",
+            "calcParams": [],
+            "visible": true,
+            "styles": {}
+          }
+        ]
+      }
+    ],
     "orderFlow": {
       "footprint": {
         "type": "bidAsk",
