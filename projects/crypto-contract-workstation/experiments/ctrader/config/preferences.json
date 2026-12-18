@@ -65,7 +65,7 @@
     "schemaVersion": 1,
     "panels": {
       "account": true,
-      "order": false,
+      "order": true,
       "dock": true,
       "replay": true,
       "status": true
