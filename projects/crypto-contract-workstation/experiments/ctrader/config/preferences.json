@@ -41,6 +41,10 @@
     },
     "cmeFeeOverrides": []
   },
+  "fixedRiskOrder": {
+    "takeProfitEnabled": true,
+    "takeProfitRatio": "2"
+  },
   "showTradeOverlays": true,
   "tradeMarkerStyle": {
     "entryColor": "#a6b5c9",
