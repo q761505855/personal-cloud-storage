@@ -188,6 +188,32 @@
         "calcParams": [],
         "visible": false,
         "styles": null
+      },
+      {
+        "name": "LINEAR_REGRESSION",
+        "calcParams": [
+          21,
+          "close"
+        ],
+        "visible": true,
+        "styles": {
+          "lines": [
+            {
+              "color": "#52b79f",
+              "style": "solid",
+              "size": 1,
+              "smooth": false,
+              "dashedValue": []
+            },
+            {
+              "color": "#7896c4",
+              "style": "solid",
+              "size": 1,
+              "smooth": false,
+              "dashedValue": []
+            }
+          ]
+        }
       }
     ],
     "sub": [
