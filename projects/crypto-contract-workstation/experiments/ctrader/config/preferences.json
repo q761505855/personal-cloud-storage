@@ -271,7 +271,7 @@
         "showDelta": true
       },
       "candleProfile": {
-        "type": "volume",
+        "type": "volumeDelta",
         "showDelta": true,
         "rows": 200,
         "valueArea": 70,
@@ -282,7 +282,10 @@
         "levelColor": "#ffcc70",
         "showValues": false,
         "width": 100,
-        "columnWidth": 200
+        "columnWidth": 200,
+        "showDeltaPercent": true,
+        "showDeltaAmount": true,
+        "showTotalVolume": true
       },
       "cvd": {
         "reset": "daily",
