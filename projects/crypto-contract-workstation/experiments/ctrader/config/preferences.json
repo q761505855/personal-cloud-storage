@@ -182,7 +182,7 @@
     ],
     "sub": [
       {
-        "height": 100,
+        "height": 242,
         "indicators": [
           {
             "name": "VOLUME_DELTA",
