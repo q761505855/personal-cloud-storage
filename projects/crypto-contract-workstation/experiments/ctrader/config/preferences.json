@@ -102,6 +102,7 @@
     "pricePrecision": 2,
     "volumePrecision": 3
   },
+  "nt8SelectedSymbol": "MNQ 03-27",
   "chartIndicators": {
     "schemaVersion": 1,
     "main": [
