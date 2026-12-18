@@ -109,7 +109,7 @@
       {
         "name": "RANGE_EFFORT",
         "calcParams": [],
-        "visible": false,
+        "visible": true,
         "styles": null
       },
       {
