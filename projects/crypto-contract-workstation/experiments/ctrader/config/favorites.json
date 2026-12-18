@@ -1,16 +1,12 @@
 {
   "schemaVersion": 1,
   "favoriteSymbols": [
-    "XAUUSD",
-    "EURUSD",
-    "USDJPY",
     "US500",
     "USTEC",
-    "SOLUSD",
-    "XAGUSD",
     "US100-USDT-SWAP",
     "US500-USDT-SWAP",
     "BTC-USDT-SWAP",
-    "ETC-USDT-SWAP"
+    "ETC-USDT-SWAP",
+    "NQ 03-27"
   ]
 }
