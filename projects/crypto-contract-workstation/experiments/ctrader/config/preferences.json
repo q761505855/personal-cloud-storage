@@ -43,7 +43,7 @@
   },
   "fixedRiskOrder": {
     "takeProfitEnabled": true,
-    "takeProfitRatio": "2"
+    "takeProfitRatio": "1"
   },
   "showTradeOverlays": true,
   "tradeMarkerStyle": {
