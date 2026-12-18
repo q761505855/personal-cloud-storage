@@ -86,7 +86,7 @@
     "volumePrecision": 0
   },
   "ctraderAccount": "live:49613453",
-  "priceSource": "databento-cme",
+  "priceSource": "nt8",
   "okxSelectedSymbol": {
     "ticker": "QQQ-USDT-SWAP",
     "name": "QQQ / USDT 永续合约",
