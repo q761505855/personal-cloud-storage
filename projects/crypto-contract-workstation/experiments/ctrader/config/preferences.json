@@ -267,21 +267,6 @@
         "width": 100,
         "columnWidth": 200
       },
-      "cvd": {
-        "reset": "daily",
-        "plot": "candlestick",
-        "showZero": true,
-        "lineWidth": 2,
-        "positiveColor": "#35c6a1",
-        "negativeColor": "#ef7881",
-        "zeroColor": "#8493a8"
-      },
-      "effort": {
-        "mode": "confirmed",
-        "percentile": 82,
-        "bounds": "candle",
-        "extendBars": 20
-      },
       "bubbles": {
         "thresholdUnit": "contracts",
         "maxNotional": 0,
@@ -301,6 +286,21 @@
         "showText": true,
         "textColor": "#f2f5fa",
         "maxBubbles": 1000
+      },
+      "cvd": {
+        "reset": "daily",
+        "plot": "candlestick",
+        "showZero": true,
+        "lineWidth": 2,
+        "positiveColor": "#35c6a1",
+        "negativeColor": "#ef7881",
+        "zeroColor": "#8493a8"
+      },
+      "effort": {
+        "mode": "confirmed",
+        "percentile": 82,
+        "bounds": "candle",
+        "extendBars": 20
       }
     }
   }
