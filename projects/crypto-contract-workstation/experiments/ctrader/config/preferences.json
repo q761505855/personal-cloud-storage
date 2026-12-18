@@ -188,13 +188,24 @@
     ],
     "sub": [
       {
-        "height": 242,
+        "height": 142,
         "indicators": [
           {
             "name": "VOLUME_DELTA",
             "calcParams": [],
             "visible": true,
             "styles": null
+          }
+        ]
+      },
+      {
+        "height": 200,
+        "indicators": [
+          {
+            "name": "CVD",
+            "calcParams": [],
+            "visible": true,
+            "styles": {}
           }
         ]
       }
