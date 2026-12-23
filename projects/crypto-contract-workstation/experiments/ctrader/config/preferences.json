@@ -45,7 +45,7 @@
     "takeProfitEnabled": false,
     "takeProfitRatio": "1"
   },
-  "showTradeOverlays": false,
+  "showTradeOverlays": true,
   "tradeMarkerStyle": {
     "entryColor": "#a6b5c9",
     "profitColor": "#4fd49f",
