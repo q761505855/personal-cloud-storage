@@ -230,13 +230,13 @@
         ]
       },
       {
-        "height": 157,
+        "height": 100,
         "indicators": [
           {
-            "name": "NQ_STOCKS",
+            "name": "CVD",
             "calcParams": [],
             "visible": true,
-            "styles": null
+            "styles": {}
           }
         ]
       }

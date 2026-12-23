@@ -1,7 +1,7 @@
 {
   "fileType": "crypto-contract-workstation-manifest",
   "schemaVersion": 1,
-  "updatedAt": 1798043920374,
+  "updatedAt": 1798044706242,
   "files": [
     {
       "path": "config/favorites.json",
@@ -12,10 +12,10 @@
     },
     {
       "path": "config/preferences.json",
-      "checksum": "0b4ba2ce66e2c181b54c182193c7b488acf47649c8b85cc3f16c3a79309ec4f8",
-      "size": 8189,
+      "checksum": "d2d25d189f124f7bc2bd36fbe17df723d885688ed73d7c151ad287e8323a5cd1",
+      "size": 8181,
       "category": "config",
-      "updatedAt": 1798043920374
+      "updatedAt": 1798044706242
     }
   ]
 }
