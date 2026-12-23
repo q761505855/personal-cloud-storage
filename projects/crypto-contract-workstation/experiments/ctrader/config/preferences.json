@@ -219,10 +219,21 @@
     ],
     "sub": [
       {
+        "height": 111,
+        "indicators": [
+          {
+            "name": "NQ_MARKETS",
+            "calcParams": [],
+            "visible": true,
+            "styles": null
+          }
+        ]
+      },
+      {
         "height": 197,
         "indicators": [
           {
-            "name": "NQ_SYNC",
+            "name": "NQ_STOCKS",
             "calcParams": [],
             "visible": true,
             "styles": null
