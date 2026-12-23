@@ -219,7 +219,7 @@
     ],
     "sub": [
       {
-        "height": 151,
+        "height": 94,
         "indicators": [
           {
             "name": "NQ_MARKETS",
@@ -230,7 +230,7 @@
         ]
       },
       {
-        "height": 100,
+        "height": 157,
         "indicators": [
           {
             "name": "CVD",
