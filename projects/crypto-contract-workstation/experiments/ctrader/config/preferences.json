@@ -196,7 +196,7 @@
           21,
           "close"
         ],
-        "visible": false,
+        "visible": true,
         "styles": {
           "lines": [
             {
