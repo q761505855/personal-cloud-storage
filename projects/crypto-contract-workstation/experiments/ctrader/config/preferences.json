@@ -121,7 +121,7 @@
       {
         "name": "IVB",
         "calcParams": [],
-        "visible": false,
+        "visible": true,
         "styles": null
       },
       {
