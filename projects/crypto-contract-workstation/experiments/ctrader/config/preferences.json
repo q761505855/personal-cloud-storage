@@ -211,19 +211,7 @@
         }
       }
     ],
-    "sub": [
-      {
-        "height": 224,
-        "indicators": [
-          {
-            "name": "NQ_MARKETS",
-            "calcParams": [],
-            "visible": true,
-            "styles": null
-          }
-        ]
-      }
-    ],
+    "sub": [],
     "orderFlow": {
       "footprint": {
         "type": "bidAsk",
