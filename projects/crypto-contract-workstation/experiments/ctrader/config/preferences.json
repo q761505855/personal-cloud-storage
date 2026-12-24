@@ -42,7 +42,7 @@
     "cmeFeeOverrides": []
   },
   "fixedRiskOrder": {
-    "takeProfitEnabled": false,
+    "takeProfitEnabled": true,
     "takeProfitRatio": "1"
   },
   "showTradeOverlays": true,
