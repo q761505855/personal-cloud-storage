@@ -211,19 +211,7 @@
         }
       }
     ],
-    "sub": [
-      {
-        "height": 275,
-        "indicators": [
-          {
-            "name": "VOLUME_DELTA",
-            "calcParams": [],
-            "visible": true,
-            "styles": null
-          }
-        ]
-      }
-    ],
+    "sub": [],
     "orderFlow": {
       "footprint": {
         "type": "bidAsk",
