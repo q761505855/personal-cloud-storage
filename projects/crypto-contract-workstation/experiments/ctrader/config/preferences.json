@@ -119,15 +119,9 @@
         "styles": null
       },
       {
-        "name": "FOOTPRINT",
-        "calcParams": [],
-        "visible": false,
-        "styles": {}
-      },
-      {
         "name": "IVB",
         "calcParams": [],
-        "visible": true,
+        "visible": false,
         "styles": null
       },
       {
